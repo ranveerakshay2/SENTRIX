@@ -195,7 +195,7 @@ SENTRIX is designed in strict compliance with national and international securit
 ## 👥 Capstone Project Group (CPG No: 299)
 
 * **Kartik Garg** (102303478) — *System Architecture, Vision Engines & Backend Core*
-* **Akshay Ranveer** (102303453) — *Developed Python modules to verify faces, track people across video frames, and re-identify them when they return to view.*
+* **Akshay Ranveer** (102303453) — *Contributed to the Python logic that checks resident identities and keeps residents marked as authorised during brief gaps in detection.*
 * **Prashant Gagneja** (102353011) — *Acoustic Threat Classifier & Digital Signal Processing*
 * **Harshit Mishra** (102319039) — *Behavioral Intelligence & Anomaly Classification*
 * **Mehul Perimal** (102315144) — *Evidence Cryptography, Database & Dashboard UI*
